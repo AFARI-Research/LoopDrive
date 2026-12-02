@@ -1,0 +1,4 @@
+navsim_config: navtest.yaml
+scenario_set: prechallenge345
+evaluation_scenarios: 345
+selector: {noc: 1.0, dac: 1.6, ddc: 0.0, ttc: 8.1, ep: 11.2, comfort: 2.0}

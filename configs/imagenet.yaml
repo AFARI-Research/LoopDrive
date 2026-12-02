@@ -1,0 +1,12 @@
+epochs: 20
+batch_per_gpu: 8
+workers: 8
+seed: 0
+learning_rate: 0.0001
+final_learning_rate: 0.000001
+weight_decay: 0.0001
+warmup_steps: 10000
+teacher_forcing_weight: 0.5
+teacher_forcing_fraction: 0.25
+prefix_weight: 1.0
+final_weight: 1.0

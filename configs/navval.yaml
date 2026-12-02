@@ -1,0 +1,7 @@
+benchmark: navval
+selector: {noc: 1.0, dac: 1.0, ddc: 0.0, ttc: 5.0, ep: 5.0, comfort: 2.0}
+long_trajectory_poses: -1
+encoder_count: 10
+trajectory_count: 8
+scorer_count: 8
+evaluation_scenes: 18179

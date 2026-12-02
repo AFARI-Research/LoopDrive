@@ -1,0 +1,13 @@
+drivor_source:
+  url: https://github.com/valeoai/DrivoR.git
+  commit: fc6e5aa144bbcb5a046e22c18f1bd5cf3af8634a
+navsim:
+  url: https://github.com/autonomousvision/navsim.git
+  navtest_commit: 0811876c274e8b058ab2be9b3dcd4d37bd23f177
+  navhard_commit: 359c7f72304bfa8273e754224a213d3751bd2340
+dinov2:
+  repo: timm/vit_small_patch14_reg4_dinov2.lvd142m
+  revision: eaffc35d4892ea5e5be5c2d7d1fbf0d27b50890b
+hugsim_garage:
+  url: https://github.com/valeoai/HUGSIM_garage.git
+  commit: c18814c0ef2b1cfdeabe33506a5d345cfbb83cbc

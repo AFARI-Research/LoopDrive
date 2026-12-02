@@ -1,0 +1,12 @@
+benchmark: navhard_two_stage
+selector: {noc: 10.0, dac: 13.0, ddc: 6.0, ttc: 14.0, ep: 15.0, comfort: 2.0}
+training_selector: {noc: 10.0, dac: 13.0, ddc: 6.0, ttc: 14.0, ep: 15.0, comfort: 2.0}
+long_trajectory_poses: -1
+future_frames: 10
+encoder_count: 10
+trajectory_count: 8
+evaluation_scenes: 5912
+recipes:
+  navtrain: {sources: [navtrain], scenes: 85109, epochs: 20, gpus: 4, batch_per_gpu: 16, workers: 4, seed: 2, lr: 0.0002, scheduler_steps: 26580}
+  simscale_65k: {sources: [navtrain, simscale_65k], scenes: 150135, epochs: 60, gpus: 8, batch_per_gpu: 16, workers: 4, seed: 2, lr: 0.000282842712474619, scheduler_steps: 70380}
+  simscale_134k: {sources: [navtrain, simscale_134k], scenes: 219841, epochs: 60, gpus: 8, batch_per_gpu: 16, workers: 6, seed: 2, lr: 0.000282842712474619, scheduler_steps: 103080}
