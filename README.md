@@ -11,7 +11,7 @@
 <sup>&#42;</sup>Work done during an internship at Afari Intelligent Drive. &nbsp;&nbsp; <sup>✉</sup>Corresponding author.<br>
 Contact: Haodi Weng (hello@vweng.org), Hao Zhao (zhaohao@air.tsinghua.edu.cn)
 
-[![Project Page](https://img.shields.io/badge/Project-Page-2C5282?style=flat)](https://victorvv-1024.github.io/LoopDrive/)
+[![Project Page](https://img.shields.io/badge/%F0%9F%8C%90%20Project-Page-2C5282?style=flat)](https://victorvv-1024.github.io/LoopDrive/)
 </div>
 
 LoopDrive is a compact camera-based end-to-end planner built on DrivoR.
