@@ -11,6 +11,7 @@
 <sup>&#42;</sup>Work done during an internship at Afari Intelligent Drive. &nbsp;&nbsp; <sup>✉</sup>Corresponding author.<br>
 Contact: Haodi Weng (hello@vweng.org), Hao Zhao (zhaohao@air.tsinghua.edu.cn)
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.06316-B31B1B?style=flat&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.06316)
 [![Project Page](https://img.shields.io/badge/%F0%9F%8C%90%20Project-Page-2C5282?style=flat)](https://victorvv-1024.github.io/LoopDrive/)
 </div>
 
@@ -188,6 +189,19 @@ DrivoR is shown on the left and LoopDrive on the right.
 **HUGSIM, stopped lead car.** Both planners eventually collide, but LoopDrive drives farther along the route.
 
 ![Closed-loop comparison showing the initial rear-end collision and LoopDrive farther along the route](assets/hugsim-later-collision.gif)
+
+## BibTeX
+
+```bibtex
+@misc{weng2026loopdrive,
+  title={LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers},
+  author={Weng, Haodi and Li, Bohan and Zhao, Tong and Luo, Dongcheng and Diao, Zhenxin and Chen, Xiwu and Tan, Feiyang and Zhou, Hangning and Zhao, Hao},
+  year={2026},
+  eprint={2612.06316},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV}
+}
+```
 
 ## Acknowledgement
 
