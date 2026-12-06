@@ -52,7 +52,11 @@ Download the DINOv2 ViT-S weights and set `DINO_WEIGHTS` to the printed path:
 python -c 'from huggingface_hub import hf_hub_download; print(hf_hub_download("timm/vit_small_patch14_reg4_dinov2.lvd142m", "model.safetensors", revision="eaffc35d4892ea5e5be5c2d7d1fbf0d27b50890b"))'
 ```
 
-The LoopDrive checkpoints will be released soon.
+Download the LoopDrive checkpoints from [Hugging Face](https://huggingface.co/AFARI-Research/LoopDrive) or [ModelScope](https://modelscope.cn/models/AFARI/LoopDrive):
+
+```bash
+python -c 'from huggingface_hub import snapshot_download; snapshot_download("AFARI-Research/LoopDrive", local_dir="checkpoints")'
+```
 
 ## Training
 
@@ -103,7 +107,7 @@ Evaluate a checkpoint:
 
 ```bash
 export EVAL_LAYOUT=/path/to/eval-layout.yaml
-export CKPT_DIR=/path/to/checkpoints
+export CKPT_DIR="$LOOPDRIVE_ROOT/checkpoints/weights"
 
 bash scripts/eval_navtest.sh --data "$EVAL_LAYOUT" --dino "$DINO_WEIGHTS" \
   --checkpoint "$CKPT_DIR/navtest-trainval-best.ckpt" --output outputs/navtest-eval
