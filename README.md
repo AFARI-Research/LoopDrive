@@ -13,6 +13,8 @@ Contact: Haodi Weng (hello@vweng.org), Hao Zhao (zhaohao@air.tsinghua.edu.cn)
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.06316-B31B1B?style=flat&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.06316)
 [![Project Page](https://img.shields.io/badge/%F0%9F%8C%90%20Project-Page-2C5282?style=flat)](https://victorvv-1024.github.io/LoopDrive/)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Weights-FFD21E?style=flat)](https://huggingface.co/AFARI-Research/LoopDrive)
+[![ModelScope](https://img.shields.io/badge/ModelScope-Weights-624AFF?style=flat)](https://modelscope.cn/models/AFARI/LoopDrive)
 </div>
 
 LoopDrive is a compact camera-based end-to-end planner built on DrivoR.
