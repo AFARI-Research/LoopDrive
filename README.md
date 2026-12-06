@@ -126,18 +126,18 @@ For HUGSIM, see [hugsim/README.md](hugsim/README.md). For parameters, latency an
 
 | Training data | PDMS | Checkpoint |
 | :--- | ---: | :--- |
-| navtrain | 93.0 | `navtest-navtrain-best.ckpt` |
-| trainval | 93.8 | `navtest-trainval-best.ckpt` |
-| trainval + SimScale 65k | 94.2 | `navtest-simscale65k-best.ckpt` |
-| trainval + SimScale 134k | **94.4** | `navtest-simscale134k-best.ckpt` |
+| navtrain | 93.0 | [`navtest-navtrain-best.ckpt`](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navtest-navtrain-best.ckpt) |
+| trainval | 93.8 | [`navtest-trainval-best.ckpt`](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navtest-trainval-best.ckpt) |
+| trainval + SimScale 65k | 94.2 | [`navtest-simscale65k-best.ckpt`](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navtest-simscale65k-best.ckpt) |
+| trainval + SimScale 134k | **94.4** | [`navtest-simscale134k-best.ckpt`](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navtest-simscale134k-best.ckpt) |
 
 ### NAVSIM v2 · navhard
 
 | Training data | EPDMS | Checkpoint |
 | :--- | ---: | :--- |
-| navtrain | 48.6 | `navhard-navtrain-best.ckpt` |
-| navtrain + SimScale 65k | 52.8 | `navhard-simscale65k-best.ckpt` |
-| navtrain + SimScale 134k | **54.0** | `navhard-simscale134k-best.ckpt` |
+| navtrain | 48.6 | [`navhard-navtrain-best.ckpt`](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navhard-navtrain-best.ckpt) |
+| navtrain + SimScale 65k | 52.8 | [`navhard-simscale65k-best.ckpt`](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navhard-simscale65k-best.ckpt) |
+| navtrain + SimScale 134k | **54.0** | [`navhard-simscale134k-best.ckpt`](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navhard-simscale134k-best.ckpt) |
 
 Navhard EPDMS varies across seeds and epochs, as also observed for DrivoR ([issue #31](https://github.com/valeoai/DrivoR/issues/31)).
 
@@ -147,15 +147,15 @@ Trained on navtrain and evaluated on navval (navtrain scenes from the official v
 
 | Variant | `--variant` | navval PDMS | Checkpoint |
 | :--- | :--- | ---: | :--- |
-| LoopDrive | `main` | **91.5** | `navhard-navtrain-best.ckpt` |
-| Loop the trajectory decoder only (12-layer ViT-S encoder) | `loop-trajectory` | 91.0 | `ablation-loop-trajectory-best.ckpt` |
-| Loop the encoder only (DrivoR trajectory decoder) | `loop-encoder` | 91.0 | `ablation-loop-encoder-best.ckpt` |
-| Loop the encoder, trajectory decoder and scorer | `loop-all` | 90.9 | `ablation-loop-all-best.ckpt` |
-| No distillation | `no-distill` | 87.5 | `ablation-no-distill-best.ckpt` |
-| Frozen encoder, no LoRA | `frozen-encoder` | 86.3 | `ablation-frozen-encoder-best.ckpt` |
-| Full fine-tuning, no LoRA | `full-finetune` | 89.5 | `ablation-full-finetune-best.ckpt` |
-| Fixed loop counts | `fixed-counts` | 91.0 | `ablation-fixed-counts-best.ckpt` |
-| No interval conditioning | `no-interval-cond` | 90.3 | `ablation-no-interval-cond-best.ckpt` |
+| LoopDrive | `main` | **91.5** | [`navhard-navtrain-best.ckpt`](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navhard-navtrain-best.ckpt) |
+| Loop the trajectory decoder only (12-layer ViT-S encoder) | `loop-trajectory` | 91.0 | [`ablation-loop-trajectory-best.ckpt`](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/ablation-loop-trajectory-best.ckpt) |
+| Loop the encoder only (DrivoR trajectory decoder) | `loop-encoder` | 91.0 | [`ablation-loop-encoder-best.ckpt`](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/ablation-loop-encoder-best.ckpt) |
+| Loop the encoder, trajectory decoder and scorer | `loop-all` | 90.9 | [`ablation-loop-all-best.ckpt`](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/ablation-loop-all-best.ckpt) |
+| No distillation | `no-distill` | 87.5 | [`ablation-no-distill-best.ckpt`](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/ablation-no-distill-best.ckpt) |
+| Frozen encoder, no LoRA | `frozen-encoder` | 86.3 | [`ablation-frozen-encoder-best.ckpt`](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/ablation-frozen-encoder-best.ckpt) |
+| Full fine-tuning, no LoRA | `full-finetune` | 89.5 | [`ablation-full-finetune-best.ckpt`](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/ablation-full-finetune-best.ckpt) |
+| Fixed loop counts | `fixed-counts` | 91.0 | [`ablation-fixed-counts-best.ckpt`](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/ablation-fixed-counts-best.ckpt) |
+| No interval conditioning | `no-interval-cond` | 90.3 | [`ablation-no-interval-cond-best.ckpt`](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/ablation-no-interval-cond-best.ckpt) |
 
 ```bash
 NAVSIM_V1="$LOOPDRIVE_ROOT/.deps/navsim-navtest"
