@@ -168,6 +168,20 @@ bash scripts/eval_navval.sh --data "$EVAL_LAYOUT" --dino "$DINO_WEIGHTS" --varia
   --checkpoint "$CKPT_DIR/ablation-loop-encoder-best.ckpt" --output outputs/navval-loop-encoder
 ```
 
+### Encoder loop counts
+
+S / M / L / Max run the encoder 8 / 10 / 12 / 15 times (234.9 / 292.4 / 350.0 / 436.3 GFLOPs). M is the default; for the others set `encoder_count` in `configs/navtest.yaml` or `configs/navhard.yaml`. Scores link to the checkpoints.
+
+| Benchmark | Training data | S | M | L | Max |
+| :--- | :--- | ---: | ---: | ---: | ---: |
+| navtest | navtrain | [92.7](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navtest-navtrain-s-best.ckpt) | [93.0](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navtest-navtrain-best.ckpt) | [93.1](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navtest-navtrain-best.ckpt) | [93.1](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navtest-navtrain-max-best.ckpt) |
+| navtest | trainval | [93.8](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navtest-trainval-best.ckpt) | [93.8](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navtest-trainval-best.ckpt) | [94.0](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navtest-trainval-best.ckpt) | [94.0](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navtest-trainval-max-best.ckpt) |
+| navtest | trainval + SimScale 65k | [93.9](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navtest-simscale65k-best.ckpt) | [94.2](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navtest-simscale65k-best.ckpt) | [94.4](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navtest-simscale65k-l-best.ckpt) | [94.3](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navtest-simscale65k-best.ckpt) |
+| navtest | trainval + SimScale 134k | [94.1](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navtest-simscale134k-best.ckpt) | [94.4](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navtest-simscale134k-best.ckpt) | [94.4](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navtest-simscale134k-best.ckpt) | [94.4](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navtest-simscale134k-max-best.ckpt) |
+| navhard | navtrain | [48.0](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navhard-navtrain-s-best.ckpt) | [48.6](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navhard-navtrain-best.ckpt) | [48.4](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navhard-navtrain-l-best.ckpt) | [48.0](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navhard-navtrain-max-best.ckpt) |
+| navhard | navtrain + SimScale 65k | [51.1](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navhard-simscale65k-s-best.ckpt) | [52.8](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navhard-simscale65k-best.ckpt) | [52.6](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navhard-simscale65k-l-best.ckpt) | [53.2](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navhard-simscale65k-max-best.ckpt) |
+| navhard | navtrain + SimScale 134k | [53.0](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navhard-simscale134k-s-best.ckpt) | [54.0](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navhard-simscale134k-best.ckpt) | [54.2](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navhard-simscale134k-l-best.ckpt) | [54.5](https://huggingface.co/AFARI-Research/LoopDrive/resolve/main/weights/navhard-simscale134k-max-best.ckpt) |
+
 ## Qualitative results
 
 DrivoR is shown on the left and LoopDrive on the right.
